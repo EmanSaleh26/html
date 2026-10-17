@@ -1,0 +1,129 @@
+
+#name{
+    text-align: center;
+    color: #1f5392;
+}
+
+#position{
+    text-align: center;
+    color: #1f5392;
+}
+
+.about , #exp{
+    color: #1f5392;
+}
+
+#paragraph{
+    font-size: 17px;
+}
+
+#skills{
+    background-color: #1f5392;
+}
+
+#overview{
+    text-align: center;
+}
+
+
+table {
+  width: 100%;
+  border-collapse: collapse; /* بيدمج حدود الخلايا في خط واحد */
+  border: 1px solid #999;
+}
+
+th {
+  background-color: #1f5392;
+  color: white;
+  padding: 8px;
+  border: 1px solid #fff;
+}
+
+td {
+  border: 1px solid #ccc;
+  padding: 4px;
+  vertical-align: middle;
+}
+
+ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+/* اللوجو: مربع بحواف دايرية وخلفية متدرجة */
+.logo {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+  font-style: italic;
+}
+
+.logo-tc { background: linear-gradient(135deg, #1f5392, #3b8bea); }
+.logo-da { background: linear-gradient(135deg, #8e33a8, #d93a64); }
+.logo-wd { background: linear-gradient(135deg, #3b9a8a, #66ad5b); }
+
+tfoot td {
+  padding: 6px;
+}
+
+
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+h1 {
+  color: #1f5392;
+  font-size: 24px;
+}
+
+fieldset {
+  border: 1px solid #999;
+  padding: 10px 15px;
+}
+
+/* نقسم الـ fieldset لـ 4 أعمدة: label | input | label | input */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr 1fr 1.5fr;
+  gap: 8px 16px;
+  align-items: center;
+}
+
+input {
+  padding: 4px;
+  border: 1px solid #666;
+  width: 100%;
+  box-sizing: border-box; /* عشان الـ padding ما يكبرش العرض */
+}
+
+.buttons {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  color: white;
+  border: 1px solid #555;
+  padding: 4px 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.btn-send  { background-color: #1f5392; }
+.btn-clear { background-color: #d62f3f; }
+
+/* على الموبايل: عمود واحد بدل 4 */
+@media (max-width: 700px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}
